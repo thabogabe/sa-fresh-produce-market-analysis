@@ -136,6 +136,15 @@ date,region,rainfall_mm
 2026-11-19,Free State (Bethlehem),0.0
 2026-11-20,Free State (Bethlehem),1.4
 2026-11-21,Free State (Bethlehem),7.8
+2026-11-22,Free State (Bethlehem),2.3
+2026-11-23,Free State (Bethlehem),52.4
+2026-11-24,Free State (Bethlehem),17.0
+2026-11-25,Free State (Bethlehem),0.7
+2026-11-26,Free State (Bethlehem),1.6
+2026-11-27,Free State (Bethlehem),1.0
+2026-11-28,Free State (Bethlehem),1.6
+2026-11-29,Free State (Bethlehem),0.0
+2026-11-30,Free State (Bethlehem),0.0
 2026-07-08,Gauteng (Johannesburg),0.0
 2026-07-09,Gauteng (Johannesburg),0.0
 2026-07-10,Gauteng (Johannesburg),0.0
@@ -280,6 +289,8 @@ date,region,rainfall_mm
 2026-11-26,Gauteng (Johannesburg),0.5
 2026-11-27,Gauteng (Johannesburg),0.4
 2026-11-28,Gauteng (Johannesburg),4.2
+2026-11-29,Gauteng (Johannesburg),0.0
+2026-11-30,Gauteng (Johannesburg),0.0
 2026-07-08,Gauteng (Pretoria),0.0
 2026-07-09,Gauteng (Pretoria),0.0
 2026-07-10,Gauteng (Pretoria),0.0
@@ -424,6 +435,8 @@ date,region,rainfall_mm
 2026-11-26,Gauteng (Pretoria),0.4
 2026-11-27,Gauteng (Pretoria),0.2
 2026-11-28,Gauteng (Pretoria),21.2
+2026-11-29,Gauteng (Pretoria),0.0
+2026-11-30,Gauteng (Pretoria),0.0
 2026-07-08,KwaZulu-Natal (Pietermaritzburg),0.0
 2026-07-09,KwaZulu-Natal (Pietermaritzburg),0.4
 2026-07-10,KwaZulu-Natal (Pietermaritzburg),0.4
@@ -568,6 +581,8 @@ date,region,rainfall_mm
 2026-11-26,KwaZulu-Natal (Pietermaritzburg),0.4
 2026-11-27,KwaZulu-Natal (Pietermaritzburg),0.0
 2026-11-28,KwaZulu-Natal (Pietermaritzburg),12.7
+2026-11-29,KwaZulu-Natal (Pietermaritzburg),0.2
+2026-11-30,KwaZulu-Natal (Pietermaritzburg),2.5
 2026-07-08,Limpopo (Tzaneen),0.0
 2026-07-09,Limpopo (Tzaneen),0.0
 2026-07-10,Limpopo (Tzaneen),0.0
@@ -712,6 +727,8 @@ date,region,rainfall_mm
 2026-11-26,Limpopo (Tzaneen),4.5
 2026-11-27,Limpopo (Tzaneen),3.0
 2026-11-28,Limpopo (Tzaneen),7.0
+2026-11-29,Limpopo (Tzaneen),0.3
+2026-11-30,Limpopo (Tzaneen),0.2
 2026-07-08,Mpumalanga (Nelspruit),0.0
 2026-07-09,Mpumalanga (Nelspruit),0.0
 2026-07-10,Mpumalanga (Nelspruit),0.0
@@ -856,6 +873,8 @@ date,region,rainfall_mm
 2026-11-26,Mpumalanga (Nelspruit),0.0
 2026-11-27,Mpumalanga (Nelspruit),0.6
 2026-11-28,Mpumalanga (Nelspruit),1.2
+2026-11-29,Mpumalanga (Nelspruit),0.1
+2026-11-30,Mpumalanga (Nelspruit),0.4
 2026-07-08,Western Cape (Ceres),0.0
 2026-07-09,Western Cape (Ceres),0.0
 2026-07-10,Western Cape (Ceres),0.0
@@ -1000,3 +1019,5 @@ date,region,rainfall_mm
 2026-11-26,Western Cape (Ceres),0.0
 2026-11-27,Western Cape (Ceres),0.0
 2026-11-28,Western Cape (Ceres),2.4
+2026-11-29,Western Cape (Ceres),0.0
+2026-11-30,Western Cape (Ceres),0.0
