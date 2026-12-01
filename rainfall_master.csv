@@ -145,6 +145,7 @@ date,region,rainfall_mm
 2026-11-28,Free State (Bethlehem),1.6
 2026-11-29,Free State (Bethlehem),0.0
 2026-11-30,Free State (Bethlehem),0.0
+2026-12-01,Free State (Bethlehem),0.0
 2026-07-08,Gauteng (Johannesburg),0.0
 2026-07-09,Gauteng (Johannesburg),0.0
 2026-07-10,Gauteng (Johannesburg),0.0
@@ -291,6 +292,7 @@ date,region,rainfall_mm
 2026-11-28,Gauteng (Johannesburg),4.2
 2026-11-29,Gauteng (Johannesburg),0.0
 2026-11-30,Gauteng (Johannesburg),0.0
+2026-12-01,Gauteng (Johannesburg),0.1
 2026-07-08,Gauteng (Pretoria),0.0
 2026-07-09,Gauteng (Pretoria),0.0
 2026-07-10,Gauteng (Pretoria),0.0
@@ -437,6 +439,7 @@ date,region,rainfall_mm
 2026-11-28,Gauteng (Pretoria),21.2
 2026-11-29,Gauteng (Pretoria),0.0
 2026-11-30,Gauteng (Pretoria),0.0
+2026-12-01,Gauteng (Pretoria),0.0
 2026-07-08,KwaZulu-Natal (Pietermaritzburg),0.0
 2026-07-09,KwaZulu-Natal (Pietermaritzburg),0.4
 2026-07-10,KwaZulu-Natal (Pietermaritzburg),0.4
@@ -583,6 +586,7 @@ date,region,rainfall_mm
 2026-11-28,KwaZulu-Natal (Pietermaritzburg),12.7
 2026-11-29,KwaZulu-Natal (Pietermaritzburg),0.2
 2026-11-30,KwaZulu-Natal (Pietermaritzburg),2.5
+2026-12-01,KwaZulu-Natal (Pietermaritzburg),0.4
 2026-07-08,Limpopo (Tzaneen),0.0
 2026-07-09,Limpopo (Tzaneen),0.0
 2026-07-10,Limpopo (Tzaneen),0.0
@@ -729,6 +733,7 @@ date,region,rainfall_mm
 2026-11-28,Limpopo (Tzaneen),7.0
 2026-11-29,Limpopo (Tzaneen),0.3
 2026-11-30,Limpopo (Tzaneen),0.2
+2026-12-01,Limpopo (Tzaneen),0.4
 2026-07-08,Mpumalanga (Nelspruit),0.0
 2026-07-09,Mpumalanga (Nelspruit),0.0
 2026-07-10,Mpumalanga (Nelspruit),0.0
@@ -875,6 +880,7 @@ date,region,rainfall_mm
 2026-11-28,Mpumalanga (Nelspruit),1.2
 2026-11-29,Mpumalanga (Nelspruit),0.1
 2026-11-30,Mpumalanga (Nelspruit),0.4
+2026-12-01,Mpumalanga (Nelspruit),0.3
 2026-07-08,Western Cape (Ceres),0.0
 2026-07-09,Western Cape (Ceres),0.0
 2026-07-10,Western Cape (Ceres),0.0
@@ -1021,3 +1027,4 @@ date,region,rainfall_mm
 2026-11-28,Western Cape (Ceres),2.4
 2026-11-29,Western Cape (Ceres),0.0
 2026-11-30,Western Cape (Ceres),0.0
+2026-12-01,Western Cape (Ceres),0.0
